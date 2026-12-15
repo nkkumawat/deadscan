@@ -1,5 +1,7 @@
 # deadscan
 
+![deadscan: find dead code and over-exported identifiers across a whole Go codebase](assets/social-preview.png)
+
 deadscan finds Go code that can be deleted or unexported, across a whole
 codebase: one module, a `go.work` workspace, or a repository holding several
 modules.
