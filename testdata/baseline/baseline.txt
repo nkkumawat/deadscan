@@ -1,0 +1,3 @@
+# Findings accepted when the baseline was taken.
+unreachable-func example.com/baseline.oldDead
+unused-type example.com/baseline.Old
